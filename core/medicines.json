@@ -1,0 +1,835 @@
+[
+  {
+    "id": "ibuprofen",
+    "name": "布洛芬",
+    "alias": [
+      "芬必得",
+      "美林",
+      "Ibuprofen"
+    ],
+    "category": "解热镇痛药",
+    "description": "非甾体抗炎药，用于退热、止痛、抗炎",
+    "usage": "成人：每次200-400mg，每日3-4次，饭后服用",
+    "side_effects": [
+      "胃肠道不适",
+      "恶心",
+      "头晕",
+      "皮疹"
+    ],
+    "contraindications": [
+      "胃溃疡",
+      "严重肝肾功能不全",
+      "对阿司匹林过敏者",
+      "孕晚期"
+    ],
+    "interaction": [
+      "避免与其他NSAIDs同服",
+      "与抗凝药合用增加出血风险"
+    ],
+    "note": "连续使用不超过3天（退热）或5天（止痛）",
+    "indications": [
+      "头痛",
+      "牙痛",
+      "痛经",
+      "关节痛",
+      "肌肉酸痛",
+      "发热"
+    ]
+  },
+  {
+    "id": "acetaminophen",
+    "name": "对乙酰氨基酚",
+    "alias": [
+      "扑热息痛",
+      "泰诺",
+      "百服宁",
+      "必理通"
+    ],
+    "category": "解热镇痛药",
+    "description": "解热镇痛药，用于退热和缓解轻中度疼痛，对胃肠道刺激小",
+    "usage": "成人：每次500-1000mg，每日不超过4次",
+    "side_effects": [
+      "肝功能异常（过量时）",
+      "恶心",
+      "皮疹"
+    ],
+    "contraindications": [
+      "严重肝功能不全",
+      "对本品过敏者"
+    ],
+    "interaction": [
+      "避免与含对乙酰氨基酚的其他药物同服",
+      "饮酒增加肝毒性"
+    ],
+    "note": "成人24小时内不超过4000mg（推荐不超过2000mg）",
+    "indications": [
+      "发热",
+      "头痛",
+      "咽痛",
+      "肌肉酸痛"
+    ]
+  },
+  {
+    "id": "amoxicillin",
+    "name": "阿莫西林",
+    "alias": [
+      "阿莫仙",
+      "Amoxicillin",
+      "羟氨苄青霉素"
+    ],
+    "category": "抗生素（青霉素类）",
+    "description": "广谱青霉素类抗生素，用于细菌感染",
+    "usage": "成人：每次500mg，每日3次",
+    "side_effects": [
+      "皮疹",
+      "腹泻",
+      "恶心",
+      "过敏反应"
+    ],
+    "contraindications": [
+      "青霉素过敏者禁用",
+      "传染性单核细胞增多症"
+    ],
+    "interaction": [
+      "与丙磺舒合用可升高血药浓度"
+    ],
+    "note": "用前必须做青霉素皮试，遵医嘱使用",
+    "indications": [
+      "咽炎",
+      "扁桃体炎",
+      "支气管炎",
+      "肺炎",
+      "尿路感染",
+      "中耳炎"
+    ]
+  },
+  {
+    "id": "azithromycin",
+    "name": "阿奇霉素",
+    "alias": [
+      "希舒美",
+      "泰力特",
+      "Azithromycin"
+    ],
+    "category": "抗生素（大环内酯类）",
+    "description": "大环内酯类抗生素，用于呼吸道、皮肤等感染",
+    "usage": "成人：每日500mg，连用3天",
+    "side_effects": [
+      "胃肠道不适",
+      "腹泻",
+      "恶心",
+      "腹痛"
+    ],
+    "contraindications": [
+      "对大环内酯类过敏者",
+      "严重肝功能不全"
+    ],
+    "interaction": [
+      "与抗酸药同服降低吸收率"
+    ],
+    "note": "餐前1小时或餐后2小时服用",
+    "indications": []
+  },
+  {
+    "id": "loratadine",
+    "name": "氯雷他定",
+    "alias": [
+      "开瑞坦",
+      "Loratadine",
+      "氯羟他定"
+    ],
+    "category": "抗组胺药（抗过敏）",
+    "description": "第二代抗组胺药，用于过敏性鼻炎、荨麻疹等",
+    "usage": "成人及6岁以上儿童：每次10mg，每日1次",
+    "side_effects": [
+      "嗜睡（较少）",
+      "口干",
+      "头痛",
+      "乏力"
+    ],
+    "contraindications": [
+      "严重肝肾功能不全"
+    ],
+    "interaction": [
+      "与酮康唑、红霉素等合用需谨慎"
+    ],
+    "note": "服药期间避免驾驶或操作精密仪器",
+    "indications": [
+      "过敏性鼻炎",
+      "荨麻疹",
+      "皮肤瘙痒",
+      "湿疹"
+    ]
+  },
+  {
+    "id": "cetirizine",
+    "name": "西替利嗪",
+    "alias": [
+      "仙特明",
+      "西可韦",
+      "Cetirizine"
+    ],
+    "category": "抗组胺药（抗过敏）",
+    "description": "第二代抗组胺药，用于过敏性鼻炎和荨麻疹",
+    "usage": "成人：每次10mg，每日1次",
+    "side_effects": [
+      "嗜睡",
+      "口干",
+      "头痛",
+      "乏力"
+    ],
+    "contraindications": [
+      "严重肾功能不全者需调整剂量"
+    ],
+    "interaction": [
+      "与中枢神经抑制剂合用增强镇静作用"
+    ],
+    "note": "司机和操作精密仪器者慎用",
+    "indications": []
+  },
+  {
+    "id": "metformin",
+    "name": "二甲双胍",
+    "alias": [
+      "格华止",
+      "Metformin",
+      "甲福明"
+    ],
+    "category": "口服降糖药",
+    "description": "2型糖尿病一线用药，减少肝糖输出，增加胰岛素敏感性",
+    "usage": "初始每次500mg，每日1-2次，随餐服用",
+    "side_effects": [
+      "胃肠道反应",
+      "恶心",
+      "腹泻",
+      "味觉异常"
+    ],
+    "contraindications": [
+      "严重肾功能不全",
+      "肝功能严重受损",
+      "酮症酸中毒"
+    ],
+    "interaction": [
+      "与造影剂合用需暂停用药"
+    ],
+    "note": "定期监测肾功能，长期使用注意维生素B12补充",
+    "indications": [
+      "2型糖尿病",
+      "多囊卵巢综合征"
+    ]
+  },
+  {
+    "id": "omeprazole",
+    "name": "奥美拉唑",
+    "alias": [
+      "洛赛克",
+      "奥克",
+      "Omeprazole"
+    ],
+    "category": "质子泵抑制剂（胃药）",
+    "description": "抑制胃酸分泌，用于胃食管反流、胃溃疡等",
+    "usage": "每日1次，每次20mg，晨起空腹服用",
+    "side_effects": [
+      "头痛",
+      "腹痛",
+      "便秘",
+      "腹泻",
+      "长期使用增加骨折风险"
+    ],
+    "contraindications": [
+      "严重肝功能不全"
+    ],
+    "interaction": [
+      "影响氯吡格雷等药物代谢"
+    ],
+    "note": "连续使用不宜超过8周，停药需逐渐减量",
+    "indications": [
+      "胃食管反流病",
+      "胃溃疡",
+      "胃炎",
+      "反酸",
+      "烧心"
+    ]
+  },
+  {
+    "id": "amlodipine",
+    "name": "氨氯地平",
+    "alias": [
+      "络活喜",
+      "压氏达",
+      "Amlodipine"
+    ],
+    "category": "降压药（钙通道阻滞剂）",
+    "description": "钙通道阻滞剂，用于高血压和冠心病治疗",
+    "usage": "成人：每次5mg，每日1次，最大剂量10mg/日",
+    "side_effects": [
+      "踝部水肿",
+      "头痛",
+      "头晕",
+      "面部潮红",
+      "心悸"
+    ],
+    "contraindications": [
+      "严重低血压",
+      "对本品过敏者"
+    ],
+    "interaction": [
+      "与CYP3A4抑制剂合用需调整剂量"
+    ],
+    "note": "每日固定时间服用，不可突然停药",
+    "indications": []
+  },
+  {
+    "id": "metoprolol",
+    "name": "美托洛尔",
+    "alias": [
+      "倍他乐克",
+      "酒石酸美托洛尔",
+      "Metoprolol"
+    ],
+    "category": "心血管药（β受体阻滞剂）",
+    "description": "选择性β1受体阻滞剂，用于高血压、心绞痛、心力衰竭",
+    "usage": "高血压：每次50-100mg，每日1-2次",
+    "side_effects": [
+      "乏力",
+      "头晕",
+      "心动过缓",
+      "手脚冰凉"
+    ],
+    "contraindications": [
+      "严重心动过缓",
+      "二度以上房室传导阻滞",
+      "哮喘",
+      "心源性休克"
+    ],
+    "interaction": [
+      "与维拉帕米合用增加心脏抑制作用"
+    ],
+    "note": "不可突然停药，需逐步减量",
+    "indications": [
+      "高血压",
+      "心律失常",
+      "心绞痛",
+      "心力衰竭"
+    ]
+  },
+  {
+    "id": "aspirin",
+    "name": "阿司匹林",
+    "alias": [
+      "拜阿司匹灵",
+      "乙酰水杨酸",
+      "Aspirin"
+    ],
+    "category": "抗血小板药",
+    "description": "抗血小板聚集药物，用于心脑血管疾病预防",
+    "usage": "预防心脑血管事件：每日75-100mg",
+    "side_effects": [
+      "胃肠道出血",
+      "恶心",
+      "胃溃疡",
+      "过敏反应"
+    ],
+    "contraindications": [
+      "胃溃疡活动期",
+      "出血体质",
+      "严重肝肾功能不全",
+      "孕晚期"
+    ],
+    "interaction": [
+      "与抗凝药合用增加出血风险",
+      "与布洛芬合用降低保护作用"
+    ],
+    "note": "肠溶片空腹服用，普通片饭后服用",
+    "indications": [
+      "冠心病",
+      "脑卒中预防",
+      "抗血小板"
+    ]
+  },
+  {
+    "id": "atorvastatin",
+    "name": "阿托伐他汀",
+    "alias": [
+      "立普妥",
+      "阿乐",
+      "Atorvastatin"
+    ],
+    "category": "降脂药（他汀类）",
+    "description": "他汀类降脂药，降低胆固醇和甘油三酯",
+    "usage": "起始每次10-20mg，每日1次，可根据情况调整至最大80mg/日",
+    "side_effects": [
+      "肌肉疼痛",
+      "肝功能异常",
+      "头痛",
+      "消化不良"
+    ],
+    "contraindications": [
+      "活动性肝病",
+      "肝功能不全",
+      "妊娠期"
+    ],
+    "interaction": [
+      "与CYP3A4抑制剂合用增加肌肉损伤风险"
+    ],
+    "note": "每日固定时间服用，定期复查肝功能",
+    "indications": [
+      "高胆固醇血症",
+      "冠心病"
+    ]
+  },
+  {
+    "id": "prednisone",
+    "name": "泼尼松",
+    "alias": [
+      "强的松",
+      "糖皮质激素",
+      "Prednisone"
+    ],
+    "category": "激素类",
+    "description": "肾上腺皮质激素，用于抗炎、抗过敏、免疫抑制",
+    "usage": "剂量因病而异，一般每日5-60mg，逐渐减量停药",
+    "side_effects": [
+      "水钠潴留",
+      "高血糖",
+      "骨质疏松",
+      "消化道溃疡",
+      "易感染"
+    ],
+    "contraindications": [
+      "活动性结核",
+      "严重感染",
+      "消化性溃疡活动期"
+    ],
+    "interaction": [
+      "与NSAIDs合用增加胃肠道出血风险"
+    ],
+    "note": "须遵医嘱逐渐减量，不可突然停药",
+    "indications": [
+      "哮喘",
+      "类风湿关节炎",
+      "过敏性疾病"
+    ]
+  },
+  {
+    "id": "sertraline",
+    "name": "舍曲林",
+    "alias": [
+      "左洛复",
+      "SSRI",
+      "Sertraline"
+    ],
+    "category": "抗抑郁药（SSRI类）",
+    "description": "选择性5-羟色胺再摄取抑制剂，用于抑郁症和焦虑症",
+    "usage": "起始每日50mg，可调整至每日200mg",
+    "side_effects": [
+      "恶心",
+      "腹泻",
+      "失眠",
+      "性功能障碍",
+      "口干"
+    ],
+    "contraindications": [
+      "与MAOI同用",
+      "对本品过敏者"
+    ],
+    "interaction": [
+      "与MAOI合用可能导致5-羟色胺综合征"
+    ],
+    "note": "起效需2-4周，不可突然停药",
+    "indications": [
+      "抑郁症",
+      "焦虑症",
+      "惊恐障碍"
+    ]
+  },
+  {
+    "id": "levothyroxine",
+    "name": "左甲状腺素",
+    "alias": [
+      "优甲乐",
+      "甲状腺素",
+      "Levothyroxine"
+    ],
+    "category": "激素类（甲状腺）",
+    "description": "甲状腺激素替代治疗，用于甲状腺功能减退",
+    "usage": "起始每日25-50μg，根据甲状腺功能调整",
+    "side_effects": [
+      "心悸",
+      "失眠",
+      "多汗",
+      "体重下降（过量时）"
+    ],
+    "contraindications": [
+      "未经纠正的肾上腺皮质功能不全",
+      "甲亢"
+    ],
+    "interaction": [
+      "与钙剂、铁剂同服影响吸收"
+    ],
+    "note": "清晨空腹服用，与其他药物间隔至少4小时",
+    "indications": []
+  },
+  {
+    "id": "allopurinol",
+    "name": "别嘌醇",
+    "alias": [
+      "别嘌呤醇",
+      "痛风宁",
+      "Allopurinol"
+    ],
+    "category": "抗痛风药",
+    "description": "抑制尿酸生成，用于高尿酸血症和痛风",
+    "usage": "起始每次100mg，每日1次，逐渐加量至每日300-600mg",
+    "side_effects": [
+      "皮疹",
+      "肝功能异常",
+      "胃肠道反应"
+    ],
+    "contraindications": [
+      "严重肝肾功能不全",
+      "急性痛风发作期"
+    ],
+    "interaction": [
+      "与硫唑嘌呤合用增加骨髓抑制风险"
+    ],
+    "note": "急性痛风发作期不宜开始用药",
+    "indications": [
+      "痛风",
+      "高尿酸血症"
+    ]
+  },
+  {
+    "id": "potassium_chloride",
+    "name": "氯化钾",
+    "alias": [
+      "补达秀",
+      "钾补充剂",
+      "Potassium Chloride"
+    ],
+    "category": "电解质补充药",
+    "description": "补充体内钾离子，用于低钾血症",
+    "usage": "剂量根据血钾水平调整，口服每日3-6g",
+    "side_effects": [
+      "胃肠道刺激",
+      "恶心",
+      "腹痛"
+    ],
+    "contraindications": [
+      "高钾血症",
+      "严重肾功能不全"
+    ],
+    "interaction": [
+      "与保钾利尿剂合用增加高钾风险"
+    ],
+    "note": "须稀释后服用，禁静脉推注",
+    "indications": []
+  },
+  {
+    "id": "montelukast",
+    "name": "孟鲁司特",
+    "alias": [
+      "顺尔宁",
+      "白三烯受体拮抗剂",
+      "Montelukast"
+    ],
+    "category": "呼吸系统药（抗哮喘）",
+    "description": "白三烯受体拮抗剂，用于哮喘和过敏性鼻炎",
+    "usage": "成人：每次10mg，每日1次，睡前服用",
+    "side_effects": [
+      "头痛",
+      "口干",
+      "腹痛",
+      "咳嗽"
+    ],
+    "contraindications": [
+      "对本品过敏者"
+    ],
+    "interaction": [
+      "与苯巴比妥合用降低效果"
+    ],
+    "note": "用于哮喘预防，不用于急性发作",
+    "indications": []
+  },
+  {
+    "id": "vitamin_c",
+    "name": "维生素C",
+    "alias": [
+      "维C",
+      "抗坏血酸",
+      "Vitamin C"
+    ],
+    "category": "维生素类",
+    "description": "水溶性维生素，增强免疫力、促进铁吸收、抗氧化",
+    "usage": "推荐日摄入量100-200mg",
+    "side_effects": [
+      "大剂量可引起腹泻",
+      "胃部不适"
+    ],
+    "contraindications": [
+      "草酸钙肾结石患者慎用"
+    ],
+    "interaction": [],
+    "note": "不宜与海鲜同食（可能产生微量砷）",
+    "indications": [
+      "感冒",
+      "口腔溃疡",
+      "免疫力低下"
+    ]
+  },
+  {
+    "id": "amiodarone",
+    "name": "胺碘酮",
+    "alias": [
+      "可达龙",
+      "Amiodarone"
+    ],
+    "category": "抗心律失常药",
+    "description": "Ⅲ类抗心律失常药物，用于多种心律失常",
+    "usage": "遵医嘱，个体化给药",
+    "side_effects": [
+      "甲状腺功能异常",
+      "肺纤维化",
+      "肝功能损害",
+      "角膜沉积",
+      "皮肤色素沉着"
+    ],
+    "contraindications": [
+      "严重窦性心动过缓",
+      "甲状腺功能亢进"
+    ],
+    "interaction": [
+      "与华法林合用增加出血风险",
+      "延长QT间期的药物"
+    ],
+    "note": "药物副作用较多，需定期监测甲状腺、肝功能和胸片",
+    "indications": [
+      "心律失常",
+      "心房颤动"
+    ]
+  },
+  {
+    "id": "med_021",
+    "name": "蒙脱石散",
+    "alias": [
+      "思密达",
+      "蒙脱石"
+    ],
+    "category": "止泻药",
+    "description": "天然蒙脱石微粒，覆盖消化道黏膜，吸附病原体",
+    "usage": "成人每次3g，每日3次，饭前服用。儿童酌减。",
+    "side_effects": "偶见便秘",
+    "contraindications": [
+      "肠梗阻"
+    ],
+    "interaction": "与其他药物间隔2小时服用",
+    "note": "急性腹泻首剂可加倍",
+    "indications": [
+      "急性腹泻",
+      "急性胃肠炎",
+      "食物中毒"
+    ]
+  },
+  {
+    "id": "med_022",
+    "name": "氨氯地平",
+    "alias": [
+      "络活喜",
+      "苯磺酸氨氯地平"
+    ],
+    "category": "降压药（钙通道阻滞剂）",
+    "description": "长效二氢吡啶类钙通道阻滞剂，扩张外周血管降压",
+    "usage": "起始剂量5mg每日一次，最大10mg/日",
+    "side_effects": "头痛、水肿、面部潮红、心悸",
+    "contraindications": [
+      "严重低血压",
+      "主动脉瓣狭窄"
+    ],
+    "interaction": "与CYP3A4抑制剂合用需谨慎",
+    "note": "需长期规律服药，不可突然停药",
+    "indications": [
+      "高血压",
+      "冠心病"
+    ]
+  },
+  {
+    "id": "med_023",
+    "name": "厄贝沙坦",
+    "alias": [
+      "安博维",
+      "ARB类降压药"
+    ],
+    "category": "降压药（ARB）",
+    "description": "血管紧张素II受体拮抗剂，阻断血管收缩和醛固酮释放",
+    "usage": "起始150mg每日一次，可增至300mg/日",
+    "side_effects": "头晕、高钾血症",
+    "contraindications": [
+      "妊娠",
+      "双侧肾动脉狭窄"
+    ],
+    "interaction": "与保钾利尿剂合用增加高钾风险",
+    "note": "干咳发生率远低于ACEI类药物",
+    "indications": [
+      "高血压",
+      "心力衰竭",
+      "糖尿病肾病"
+    ]
+  },
+  {
+    "id": "med_024",
+    "name": "华法林",
+    "alias": [
+      "华法令",
+      "苄丙酮香豆素"
+    ],
+    "category": "抗凝药",
+    "description": "维生素K拮抗剂，抑制凝血因子合成",
+    "usage": "初始2.5-5mg/日，根据INR调整剂量",
+    "side_effects": "出血、皮肤坏死、紫趾综合征",
+    "contraindications": [
+      "活动性出血",
+      "严重高血压",
+      "妊娠"
+    ],
+    "interaction": "与多种药物和食物（富含维K蔬菜）有相互作用",
+    "note": "需定期监测INR，目标范围2.0-3.0",
+    "indications": [
+      "心房颤动",
+      "深静脉血栓",
+      "肺栓塞",
+      "心脏瓣膜置换术后"
+    ]
+  },
+  {
+    "id": "med_025",
+    "name": "胰岛素（甘精胰岛素）",
+    "alias": [
+      "来得时",
+      "长效胰岛素"
+    ],
+    "category": "降糖药",
+    "description": "长效基础胰岛素类似物，平稳控制24小时血糖",
+    "usage": "每日一次皮下注射，剂量个体化",
+    "side_effects": "低血糖、注射部位脂肪萎缩",
+    "contraindications": [
+      "低血糖"
+    ],
+    "interaction": "与口服降糖药联用增加低血糖风险",
+    "note": "不可静脉注射，注射部位需轮换",
+    "indications": [
+      "1型糖尿病",
+      "2型糖尿病",
+      "妊娠期糖尿病"
+    ]
+  },
+  {
+    "id": "med_026",
+    "name": "阿卡波糖",
+    "alias": [
+      "拜糖平",
+      "α-糖苷酶抑制剂"
+    ],
+    "category": "降糖药",
+    "description": "抑制肠道α-糖苷酶，延缓碳水化合物吸收",
+    "usage": "起始50mg每日三次，餐前即刻或随餐服用",
+    "side_effects": "腹胀、排气增多、腹泻",
+    "contraindications": [
+      "炎症性肠病",
+      "肠梗阻",
+      "严重肾功能不全"
+    ],
+    "interaction": "与其他降糖药合用增加低血糖风险",
+    "note": "低血糖时需用葡萄糖纠正，蔗糖无效",
+    "indications": [
+      "2型糖尿病",
+      "糖耐量异常"
+    ]
+  },
+  {
+    "id": "med_027",
+    "name": "秋水仙碱",
+    "alias": [
+      "秋水仙素"
+    ],
+    "category": "抗痛风药",
+    "description": "抑制中性粒细胞趋化和炎症介质释放",
+    "usage": "急性期：首剂1mg，1h后0.5mg，之后0.5mg bid-tid",
+    "side_effects": "恶心、呕吐、腹泻、骨髓抑制",
+    "contraindications": [
+      "严重肝肾功能不全"
+    ],
+    "interaction": "与他汀类合用增加肌病风险",
+    "note": "治疗窗窄，注意剂量。出现腹泻即停药。",
+    "indications": [
+      "痛风急性发作",
+      "家族性地中海热"
+    ]
+  },
+  {
+    "id": "med_028",
+    "name": "氯吡格雷",
+    "alias": [
+      "波立维",
+      "抗血小板药"
+    ],
+    "category": "抗血小板药",
+    "description": "P2Y12受体拮抗剂，抑制血小板聚集",
+    "usage": "负荷量300-600mg，维持量75mg/日",
+    "side_effects": "出血、瘀斑、胃肠道不适",
+    "contraindications": [
+      "活动性出血",
+      "严重肝损害"
+    ],
+    "interaction": "与PPI（奥美拉唑）合用可能降低疗效",
+    "note": "支架术后需与阿司匹林双抗治疗",
+    "indications": [
+      "急性冠脉综合征",
+      "脑卒中",
+      "冠脉支架术后"
+    ]
+  },
+  {
+    "id": "med_029",
+    "name": "右美沙芬",
+    "alias": [
+      "惠菲宁",
+      "中枢镇咳药"
+    ],
+    "category": "镇咳药",
+    "description": "中枢性镇咳药，抑制延髓咳嗽中枢",
+    "usage": "成人每次15-30mg，每日3-4次",
+    "side_effects": "头晕、嗜睡、恶心",
+    "contraindications": [
+      "痰多者",
+      "哮喘"
+    ],
+    "interaction": "与MAO抑制剂合用可能引起5-HT综合征",
+    "note": "适用于干咳无痰，痰多者不宜使用",
+    "indications": [
+      "感冒",
+      "支气管炎",
+      "咽炎（干咳）"
+    ]
+  },
+  {
+    "id": "med_030",
+    "name": "氨溴索",
+    "alias": [
+      "沐舒坦",
+      "化痰药"
+    ],
+    "category": "祛痰药",
+    "description": "促进呼吸道黏液分泌和纤毛运动，稀释痰液",
+    "usage": "成人每次30mg，每日3次",
+    "side_effects": "胃肠道不适、过敏反应",
+    "contraindications": [],
+    "interaction": "与抗生素（阿莫西林等）合用可增加肺组织浓度",
+    "note": "多饮水有助于稀释痰液",
+    "indications": [
+      "支气管炎",
+      "肺炎",
+      "COPD",
+      "咳痰困难"
+    ]
+  }
+]
